@@ -8,3 +8,5 @@
 - 📫 How to reach me: Carlos
 - 😄 Pronouns: Panchito
 - ⚡ Fun fact: Me gusta el arroz
+
+Espero ser mejor y aprender cosas bonitas en Delta
