@@ -9,4 +9,6 @@
 - 😄 Pronouns: Panchito
 - ⚡ Fun fact: Me gusta el arroz
 
-Espero ser mejor y aprender cosas bonitas en Delta
+Espero ser mejor y aprender cosas bonitas en Delta 
+
+"Vive una vida que recordarás"
